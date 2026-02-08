@@ -1,4 +1,4 @@
-<!-- Page 1 -->
+> Page 1
 
 # 1.1 Introduction
 
@@ -6,95 +6,86 @@
 
 [User Manual (Unofficial, September 2018)](https://medias.audiofanzine.com/files/korg-electribe-2-sampler-aide-memoire-ld-480188.pdf)
 
-[Korg electribe 2 sampler (Black)](KorgGPTImages.md/![p1_1])
-[Korg electribe 2 sampler (Red)](KorgGPTImages.md/![p1_1])
-
-<!-- Page 2 -->
-
-## Short contents (overview)
-
-The original PDF shows a detailed table of contents here.  
-In this Markdown version you can use:
-
--   the later “Contents” sections, and
--   section numbers like **1.3**, **2.2.1**, **2.3.5**
-
-to navigate. The numbering follows the original manuals:
-
--   **1.x** – user manual style topics (connections, playing, recording, sampling)
--   **2.x** – advanced use and detailed parameter guides
--   **3.x** – software tools
--   **4.x** – online resources, tips, reviews, tutorials
+![Korg electribe 2 sampler (Black)](https://raw.githubusercontent.com/M6D6M6A/KorgGPT/refs/heads/main/images/p1_1.jpg)
+![Korg electribe 2 sampler (Red)](https://raw.githubusercontent.com/M6D6M6A/KorgGPT/refs/heads/main/images/p1_2.jpg)
 
 ---
 
-<!-- Page 3 -->
+> Page 2
 
-## Downloading the original PDF
+## Summary (See full summary at the end)
 
-You can download the latest French version of the original aide-memoire from the
-Audiofanzine product page for the electribe:
-
-> Audiofanzine → Korg electribe 2 (2014) → “Medias / autres”
-
-The idea behind this Markdown version is to work alongside that PDF as a
-text-friendly, searchable reference.
-
-### Do not print
-
-The original author explicitly advises against printing the PDF:
-
--   The document changes over time.
--   It is designed for **screen use** on a computer or tablet.
--   Navigation relies on **hyperlinks to sections**.
-
-The author explains that they used to print technical documents but eventually
-switched to digital only, because:
-
--   It saves paper and printing costs.
--   It makes filing, searching and navigation much easier.
--   You always have the **latest version** available on all computers and tablets,
-    from anywhere, using a personal cloud (for example Google Drive, iCloud, and so on).
-
-Treat this guide as a living digital document rather than something to bind and shelve.
-
-### Call for contributions
-
-The original French guide is a community document. The author invites users to:
-
--   suggest **corrections**
--   add **clarifications**
--   propose **extra information and tips**
-
-In the PDF version the suggested workflow is:
-
-1. Add comments directly in the PDF using the **Notes** tool in Acrobat Reader.
-2. Send the annotated file (or a message) to the author so the guide can be updated.
-3. Discuss in the relevant Audiofanzine tutorial thread so everyone benefits.
-
-You can adopt the same spirit for this Markdown file:
-
--   keep your own copy under version control,
--   add your own notes, patterns and workflows,
--   clearly separate “original manual information” from “your additions”.
-
-### Typographic conventions
-
-To keep the document readable and consistent:
-
--   **Bold terms** name **physical elements**:  
-    controls on the top panel, and connectors on the rear panel.
--   `"Quoted terms"` name **screen items and software functions**:  
-    options shown on the display, menu entries, parameters.
-
-There is one exception:
-
--   In chapters that deal **only with software** (editors, librarians etc.),  
-    the screen options may also be written in **bold** to improve legibility.
+|       |                                                              |         |
+| ----- | ------------------------------------------------------------ | ------- |
+| **1** | **USER MANUAL**                                              | **4**   |
+| 1.1   | INTRODUCTION                                                 | 5       |
+| 1.2   | WHERE TO FIND WHAT?                                          | 6       |
+| 1.3   | CONNECTIONS                                                  | 7       |
+| 1.4   | CONTROL PANEL OVERVIEW (SEE § 2.1 BELOW FOR DETAILS)         | 11      |
+| 1.5   | SOUND PRODUCTION                                             | 12      |
+| 1.6   | PLAYING MUSIC                                                | 15      |
+| 1.7   | RECORDING PLAY                                               | 19      |
+| 1.8   | EDITING A “MOTIF”                                            | 22      |
+| 1.9   | SOME GLOBAL SETTINGS: “GLOBAL PARAMETERS”                    | 24      |
+| 1.10  | FUNCTIONS RESERVED FOR THE “ELECTRIBE SAMPLER” MODEL         | 28      |
+| 1.11  | SAMPLING FUNCTIONS (ELECTRIBE SAMPLER MODEL ONLY)            | 30      |
+| 1.12  | APPENDICES: LISTS                                            | 34      |
+|       |                                                              |         |
+| **2** | **ADVANCED USE**                                             | **38**  |
+| 2.1   | CONTROL PANEL DETAILS                                        | 38      |
+| 2.2   | ELECTRIBE 2 MODEL PARAMETER GUIDE                            | 42      |
+| 2.3   | ELECTRIBE SAMPLER MODEL PARAMETER GUIDE                      | 79      |
+|       |                                                              |         |
+| **3** | **SOFTWARE**                                                 | **114** |
+| 3.1   | “E2SEDIT” EDITOR FOR “ELECTRIBE SAMPLER” BY DAVE SCHROETER   | 114     |
+| 3.2   | “ELECTRIBE SAMPLE MANAGER” BY INGOLF KOCH (PC FREE, MAC $10) | 117     |
+| 3.3   | “ELECTRIBE2 PATTERN EDITOR” FOR “MAX FOR LIVE” BY XANADU     | 118     |
+| 3.4   | “OE2SSLE” SAMPLE EDITOR BY JONATHANTAQUET                    | 119     |
+|       |                                                              |         |
+| **4** | **INTERNET RESOURCES**                                       | **133** |
+| 4.1   | MUSIC RESOURCES                                              | 133     |
+| 4.2   | TIPS                                                         | 135     |
+| 4.3   | REVIEWS                                                      | 138     |
+| 4.4   | VIDEO TUTORIALS                                              | 148     |
+| 4.5   | TUTORIALS                                                    | 149     |
 
 ---
 
-<!-- Page 4 -->
+> Page 3
+
+## [Download the latest version of this PDF](https://fr.audiofanzine.com/groove-machine/korg/electribe-2014/medias/autres/)
+
+## Do Not Print
+
+This document, which is subject to change, is not intended for printing. Everything is designed to facilitate navigation on a computer or tablet screen, thanks to hypertext links to the paragraphs.
+
+I used to print all technical documents before switching from paper to digital, which has nothing but advantages:
+
+-   less paper and printing costs
+-   easier filing
+-   searching
+-   navigation
+-   always the latest version available on all computers and tablets from anywhere thanks to a personal cloud (e.g., [Google Drive](https://www.google.com/drive/), [iCloud](https://www.icloud.com/), or other).
+
+## CALL FOR CONTRIBUTIONS
+
+If you have any corrections, clarifications, or additions to make, you can write them in the PDF file using the “Notes” tool in Acrobat Reader (menu below), and send me the file
+(or a message if you prefer) so that I can complete the document.
+
+![Guide](https://github.com/M6D6M6A/KorgGPT/blob/main/images/p3_1.png?raw=true)
+
+Respond [in the AF tutorial](https://fr.audiofanzine.com/korg/electribe/pedago/tutoriels/korg-electribe-2-sampler-aide-memoire-8123/https:/fr.audiofanzine.com/korg/electribe/pedago/tutoriels/korg-electribe-2-sampler-aide-memoire-8123/) so that everyone can benefit, or use [Audiofanzine messaging](http://fr.audiofanzine.com/membres/939970/) for any other feedback.
+
+## Typographical conventions
+
+-   Terms in bold refer to physical elements — the controls on the top panel
+    and the connectors on the rear panel.
+-   Terms in quotation marks refer to options displayed on the screen and software features.
+    > **Exception: In chapters dealing exclusively with software, options are written in bold for greater readability.**
+
+---
+
+> Page 4
 
 ## About this document
 
@@ -4781,18 +4772,251 @@ Use cases:
 -   Practice and refine live sets by recording and listening back.
 -   Resample your own performance internally or to an external recorder.
 
----
+> Page 162
 
-### 5 Complete contents and index (summary)
+# Complete summary (See the short summary at the beginning)
 
-The last pages of the PDF contain:
+1 USER MANUAL 4
+1.1 INTRODUCTION 5
+1.2 WHERE TO FIND WHAT? 6
+1.3 CONNECTIONS 7
+1.3.1 REAR PANEL 7
+1.3.2 POWER SUPPLY 9
+1.3.3 INSERTING AND REMOVING A MEMORY CARD 9
+1.4 CONTROL PANEL AT A GLANCE (SEE § 2.1 BELOW FOR DETAILS) 11
+1.5 SOUND PRODUCTION 12
+1.5.1 TURNING THE INSTRUMENT ON/OFF 12
+1.5.2 BASIC OPERATION 12
+1.5.3 PLAYING A "PATTERN “ 13
+1.5.4 SELECTING A ”PART" 13
+1.6 PLAYING MUSIC 15
+1.6.1 USING THE TRIGGER PADS: “TRIGGER PADS” 15
+1.6.1.1 “Keyboard” Pad Mode 15
+1.6.1.2 ‘Chords’ Pad Mode 16
+1.6.2 USING THE TOUCH PAD: " TOUCH PAD“ 16
+1.6.3 USING THE ”GATE ARPEGGIATOR“ 17
+1.6.4 USING THE ”MASTER EFFECTS“ 17
+1.6.5 PLAYING WITH A ”PATTERN SET“ 18
+1.6.6 SETTING THE ”TEMPO / BPM" 18
+1.6.7 INTRODUCING SOUND VARIATIONS WITH THE KNOB 18
+1.7 RECORDING YOUR PLAYING 19
+1.7.1 RECORDING IN REAL TIME 19
+1.7.2 STEP-BY-STEP EDITING: STEP EDIT 19
+1.7.3 RECORDING PLAYING DATA: “MOTION SEQUENCE” 20
+1.7.4 SAVING A “PATTERN” 21
+1.8 EDITING A “PATTERN” 22
+1.8.1 MUTING A “PART”: “PART MUTE” 22
+1.8.2 DELETING A “PART”: “PART ERASE” 22
+1.8.3 COPYING A ‘PART’: “PART COPY” 22
+1.8.4 CHANGING “PATTERN” SETTINGS 22
+1.9 SOME GLOBAL SETTINGS: GLOBAL PARAMETERS 24
+1.9.1 METRONOME SETTING 24
+1.9.2 BATTERY TYPE SETTING: “BATTERY TYPE” 24
+1.9.3 SETTING THE DISPLAY CONTRAST: “LCD CONTRAST” 25
+1.9.4 POWER SAVING MODE: “POWER SAVE” 25
+1.9.5 “AUTO OFF” FUNCTION 25
+1.9.6 GLOBAL MIDI CHANNEL SETTING: “MIDI GLOBAL CH.” 25
+1.9.7 SYNCHRONIZING PLAY WITH AN EXTERNAL DEVICE: “CLOCK MODE” 25
+1.9.8 USING AN SD MEMORY CARD 26
+1.9.9 USING THE “EVENT RECORDER” FUNCTION 26
+1.9.10 FORMATTING USER DATA 27
+1.10 FUNCTIONS RESERVED FOR THE “ELECTRIBE SAMPLER” MODEL 28
+1.10.1 NEW FUNCTIONS OF THE “ELECTRIBE SAMPLER” 28
 
--   A **complete table of contents** for the whole memo,
--   Page references for every section and subsection,
--   Compact **summary lists** of all chapters and appendices.
+> Page 163
 
-You already keep all **structured lists and tables** (oscillator types, filter types, FX lists, MIDI charts, pattern lists, menu tree and so on) in your **separate tables file**, so this closing section does not add new technical explanations beyond what is already captured in:
+1.10.2 DIFFERENCES IN CERTAIN SPECIFIC PLAY FUNCTIONS 29
+1.11 SAMPLING FUNCTIONS (ELECTRIBE SAMPLER MODEL ONLY) 30
+1.11.1 SAMPLING 30
+1.11.2 RESAMPLING RESAMPLING 31
+1.11.3 EDITING A SAMPLE 32
+1.11.4 IMPORTING/EXPORTING SAMPLES AND PATTERNS 33
+1.12 APPENDICES: LISTS 34
+1.12.1 LIST OF FAULTS & SOLUTIONS 34
+1.12.2 LIST OF ERROR MESSAGES 35
+1.12.3 TECHNICAL SPECIFICATIONS 36
+1.12.4 SIMPLIFIED MIDI IMPLEMENTATION 37
 
--   Your cleaned English text file (this document),
--   Your dedicated tables file for numeric and reference data,
--   Your images file for screenshots and diagrams.
+2 ADVANCED USE 38
+2.1 CONTROL PANEL IN DETAIL 38
+2.1.1 ABOUT THE “FILTER” VALUE 41
+2.2 GUIDE TO THE PARAMETERS OF THE “ELECTRIBE 2” MODEL 42
+2.2.1 “MOTIF” PARAMETERS: BPM, SWING, BEAT, LENGTH, LEVEL, MFX TYPE, ETC. 42
+2.2.2 PART PARAMETERS 45
+2.2.3 STEP-BY-STEP EDITING: STEP EDIT 47
+2.2.4 PART FUNCTIONS: COPY, “CLEAR” 48
+2.2.5 “GLOBAL PARAMETERS” 49
+2.2.6 “DATA UTILITY”: IMPORT/EXPORT DATA TO SD CARD (PATTERN, AUDIO, ABLETON LIVE SET, INITIALIZE, FACTORY RESET, CARD FORMAT, UPDATE) 50
+2.2.7 “EVENT REC/PLAY” 52
+2.2.8 “ELECTRIBE 2” APPENDICES: LISTS 53
+2.2.8.1 List of shortcuts using the Shift button (see § § 2.3.9.1 below) 53
+2.2.8.2 “electribe 2”: OSC Type List 54
+2.2.8.3 “electribe 2”: Modulation Type List 57
+2.2.8.4 “electribe 2”: Filter Type List 58
+2.2.8.5 “electribe 2” Scale List 59
+2.2.8.6 “electribe 2”: MFX Type List 60
+2.2.8.7 “electribe 2”: IFX Type List 60
+2.2.8.8 “electribe 2”: Groove Type List 60
+2.2.8.9 “electribe 2”: Pattern List 61
+2.2.8.10 “electribe 2”: Menu Tree 64
+2.2.8.1 “electribe 2” MIDI Implementation Revision 1.00 (Jan. 9, 2015) 65
+2.2.8.1.1 TRANSMITTED DATA 65 2.2.8.1.1.1 CHANNEL MESSAGES [H]: Hex, [D]:Decimal 65
+2.2.8.1.1.2 SYSTEM REALTIME MESSAGES 66
+2.2.8.1.1.3 UNIVERSAL SYSTEM EXCLUSIVE MESSAGES 66
+2.2.8.1.1.4 SYSTEM EXCLUSIVE MESSAGES 67
+2.2.8.1.1.5 SEARCH DEVICE REPLY 67
+2.2.8.1.2 RECOGNIZED RECEIVE DATA 68
+2.2.8.1.2.1 CHANNEL MESSAGES 68
+2.2.8.1.2.2 SYSTEM REALTIME MESSAGES 69
+2.2.8.1.2.3 UNIVERSAL SYSTEM EXCLUSIVE MESSAGE (NON-REALTIME) 69
+2.2.8.1.2.4 UNIVERSAL SYSTEM EXCLUSIVE MESSAGE (REALTIME) 69
+2.2.8.1.2.5 SYSTEM EXCLUSIVE MESSAGE 70
+2.2.8.1.2.6 SEARCH DEVICE REQUEST 70
+2.3 GUIDE TO THE PARAMETERS OF THE “ELECTRIBE SAMPLER” MODEL 79
+
+> Page 164
+
+2.3.1 “MOTIF” PARAMETERS: BPM, SWING, BEAT, LENGTH, LEVEL, MFX TYPE, ETC. (SAME AS § 2.2.1 ABOVE)
+79 2.3.2 “PART” PARAMETERS (SAME AS § 2.2.2 ABOVE) 79
+2.3.3 STEP-BY-STEP EDITING: “STEP EDIT” 79
+2.3.4 “PART” FUNCTIONS: “COPY,” ‘CLEAR’ (SAME AS § 2.2.4 ABOVE) 79
+2.3.5 EDITING SAMPLES 80
+2.3.5.1 About “Time Slice” 81
+2.3.5.2 Cutting a sample with “Time Slice” “ 81
+2.3.5.3 Using a sample cut with ”Time Slice“ 82
+2.3.5.4 Canceling ”Time Slice“ processing 82
+2.3.6 ”GLOBAL PARAMETERS“ 83
+2.3.7 ”DATA UTILITY": IMPORT/EXPORT DATA TO SD CARD (PATTERN, AUDIO, ABLETON LIVE SET, INITIALIZE, FACTORY RESET, CARD FORMAT, UPDATE) 87
+2.3.8 “EVENT REC/PLAY” 88
+2.3.9 “ELECTRIBE SAMPLER”: APPENDICES: LISTS 89
+2.3.9.1 List of Shift Button Shortcuts 89
+2.3.9.2 OSC Type List: Sample List 91
+2.3.9.3 Modulation Type List (Same as Electribe § 2.2.8.3 above) 94
+2.3.9.4 Filter Type List 94
+2.3.9.5 Scale List (Same as Electribe 2 § 2.2.8.5 above) 94
+2.3.9.6 MFX Type List (Same as Electribe 2 § 2.2.8.6 above) 94
+2.3.9.7 IFX Type List (Same as Electribe 2 § 2.2.8.7 above) 94
+2.3.9.8 Groove Type List (Same as electribe2 § 2.2.8.8 above) 94
+2.3.9.1 Pattern List 95 2.3.9.2 electribe sampler MIDI Implementation Revision 1.00 (Apr. 27, 2015) 98
+2.3.9.2.1 TRANSMITTED DATA 98
+2.3.9.2.1.1 CHANNEL MESSAGES [H]:Hex, [D]: Decimal 98
+2.3.9.2.1.2 SYSTEM REALTIME MESSAGES 99
+2.3.9.2.1.3 UNIVERSAL SYSTEM EXCLUSIVE MESSAGES 99
+2.3. 9.2.1.4 SYSTEM EXCLUSIVE MESSAGES 100
+2.3.9.2.1.5 SEARCH DEVICE REPLY 100
+2.3.9.2.2 RECOGNIZED RECEIVE DATA 101
+2.3.9.2.2.1 CHANNEL MESSAGES 101
+2.3.9.2.2.2 SYSTEM REALTIME MESSAGES 102
+2.3.9.2.2.3 UNIVERSAL SYSTEM EXCLUSIVE MESSAGE (NON REALTIME) 102
+2.3.9.2.2.4 UNIVERSAL SYSTEM EXCLUSIVE MESSAGE (REALTIME) 102
+2.3.9.2.2.5 SYSTEM EXCLUSIVE MESSAGE 103
+2.3.9.2.2.6 SEARCH DEVICE REQUEST 103
+2.3.9.1 “electribe Sampler”: Menu Tree 112
+
+3 SOFTWARE 114
+3.1 “E2SEDIT” EDITOR FOR “ELECTRIBE SAMPLER” BY DAVE SCHROETER 114
+3.1.1 OVERVIEW 114
+3.1.2 DOCUMENTATION 115
+3.2 “ELECTRIBE SAMPLE MANAGER” BY INGOLF KOCH (FREE FOR PC, $10 FOR MAC) 117
+3.3 “ELECTRIBE2 PATTERN EDITOR” FOR “MAX FOR LIVE” BY XANADU 118
+3.4 “OE2SSLE” SAMPLE EDITOR BY JONATHANTAQUET 119
+3.4.1 HELP IN FRENCH FROM THE SOFTWARE AUTHOR IN JANUARY 2017 120
+3.4.2 HELP ON GITHUB IN JANUARY 2019 121 3.4.2.1 Basics 124
+
+> Page 165
+
+3.4.2.1.1 “Open” 124
+3.4.2.1.2 “Save as” 124
+3.4.2.1.3 Removing samples from the library 125
+3.4.2.1.4 Importing samples 125
+3.4.2.1.5 Exporting samples to WAV files 126
+3.4.2.1.6 Listening to a sample 126
+3.4.2.1.7 Moving a sample 127
+3.4.2.2 Common sample properties 127
+3.4.2.2.1 Sample number 128
+3.4.2.2.2 Sample name 128
+3.4.2.2.3 Sample category 128
+3.4.2.2.4 Single sample or loop sample 128
+3.4.2.2.5 Playback level 129
+3.4.2.2.6 Sample track 129
+3.4.2.2.7 Sampling frequency (Hz) 129
+3.4.2.2.8 Time (in seconds) 129
+3.4.2.2.9 Mono / Stereo 129
+3.4.2.2.10 Sample size 129
+3.4.2.3 Advanced sample properties (loop / slices ...) 129
+3.4.2.3.1 Normal sample options 130
+3.4.2.3.2 Sliced sample options 130
+3.4.2.3.3 Sliced Step Examples 131
+3.4.2.3.4 Warning 131
+3.4.2.4 Software Information 131
+3.4.2.5 Buy Me a Beer 131
+4 INTERNET RESOURCES 133
+4.1 MUSIC RESOURCES 133
+4.1.1 KORG 133
+4.1.2 “SYNTH” DEFAULT INIT FOR ELECTRIBE 2 BY TAREKITH 133
+4.2 TIPS 135
+4.2.1 HIATZ'S “ELECTRIBE 2 – TIPS/TECHNIQUES AMONG FRIENDS” TUTORIALS 135
+4.2.2 TRANSPOSING AN ENTIRE PATTERN OR PAD LIVE (BY NOHMAD23) 135
+4.2.3 RECOVERING INTERESTING SOUNDS FROM A SET OF FACTORY OR ARTIST PATTERNS (BY G.W. CHILDS IV) 136
+4.2.4 PLAYING WITH A MASTER KEYBOARD 136
+4.2.5 MASTER KEYBOARD + ELECTRIBE 2 + ANALOG SYNTHESIZERS 136
+4.2.6 MINI JACK TO MIDI ADAPTER 137
+4.3 REVIEWS 138
+4.3.1 AUDIOFANZINE REVIEW OF THE KORG “ELECTRIBE 2” 138
+4.3.1.1 Petit Gris 138
+4.3.1. 2 Mini-jack mania 138
+4.3.1.3 At your fingertips 139
+4.3.1.4 Big potato 139
+4.3.1.5 Mixed synthesis 139
+4.3.1.6 Effects galore 140
+4.3.1.7 Motif mania 140
+4.3. 1.8 Card games 141
+4.3.1.9 Epilogue 141
+4.3.1.10 Our opinion 141
+4.3.2 AUDIOFANZINE TEST OF THE KORG “ELECTRIBE SAMPLER” 142
+
+> Page 166
+
+4.3.2.1 Small black 142
+4.3.2.2 Sampling input 143
+4.3.2.3 In your hands 143
+4.3.2.4 Let's get started 143
+4.3.2.5 Serial sampling 144
+4.3. 2.6 Lightweight synthesis 145
+4.3.2.7 Mass effects 145
+4.3.2.8 Pattern mania 145
+4.3.2.9 À la carte 146
+4.3.2.10 Final word 146
+4.3.2.11 Our opinion 147
+4.4 VIDEO TUTORIALS 148
+4.4.1 KORG (NOTHING AT ALL... :() 148
+4.4.2 LA BOITE NOIRE (KORG IMPORTER, SO IN FRENCH!) 148
+4.4.3 MISCELLANEOUS (IN ENGLISH BUT WITH FRENCH SUBTITLES) 148
+4.5 TUTORIALS 149
+4.5.1 5 TIPS TO SPEED UP YOUR KORG ELECTRIBE 2 WORKFLOW (G.W. CHILDS IV) 149
+4.5.1.1 Clear Sequence Not Pattern 149
+4.5.1.2 Save For Success 149
+4.5.1.3 Choose Wisely 150
+4.5.1.4 Make New From Old 150
+4.5.1.5 Scale Mode 151
+4.5.2 WORKFLOW 1: EFFORTLESS KNOB-BASED SOUND (SYNTH/SAMPLE) SHAPING WITH ELECTRIBE 2/SAMPLER (KORG) 153
+4.5.2.1 Effortless knob-based synth creation (both Electribe 2/Sampler) 153
+4.5.2.1.1 Modulation section for quick access to dramatic sound-shaping parameters 153
+4.5.2.1.2 A wide selection of insert effects add the final touch to parts and patterns 153
+4.5.2.2 A powerful and expansive analog modeling + PCM sound engines (Electribe 2 only) 154
+4.5.2.3 Effortless knob-based sample shaping (electribe Sampler Only) 155
+4.5.2.3.1 Import any waveform and even resample 155
+4.5.2.3.2 High-quality preset samples that let your ideas take shape quickly 156
+4.5.2.4 From inspiration to pattern creation in seconds (Both Electribe 2/Sampler) 157
+4.5.2.4.1 Velocity-sensitive trigger pads and X/Y touch pad work together; input notes or X/Y-generated phrases to bring your ideas to life. 157
+4.5.2.4.2 Motion Sequence records parameter movements 158
+4.5.2.4.3 Last Step selector generates unconventional time signatures 158
+4.5.2.4.4 Groove adds a natural rhythmic feel 158
+4.5.1 WORKFLOW 2: FROM STUDIO TO STAGE, TOTAL CONTROL OVER YOUR PATTERNS (BOTH "ELECTRIBE 2/SAMPLE") (KORG) 159
+4.5.1.1 Control your sequences in real time with absolute freedom 159
+4.5.1.2 Use Pattern Set and Pattern Chain to build and organize full arrangements 159
+4.5.1.3 X/Y pad offers real-time effects performance 160
+4.5.1.4 Sync, MIDI, and Audio In jacks for integration into any setup 160
+4.5.1.5 Add the finishing touches to the sequences you've entered 161
+4.5.1.5.1 Inter-operation with “Ableton Live” for a new production workflow 161
+4.5.1.5.2 “Event recorder” captures your performances as you play them 161
